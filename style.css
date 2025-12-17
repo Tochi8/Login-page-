@@ -1,0 +1,230 @@
+/*page styling and layout */
+body {
+    background-color:  #353333;
+    color: white;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* grid section */
+.home-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-radius: 8px;
+    max-width: 2000px;
+    gap: 40px;
+    margin: 0 auto;
+    margin-top: 70px;
+    margin-bottom: 50px;
+    padding: 5px;
+    width: 1600px;
+    height: 80vh;
+    background-color: #1f1d1d;
+    color: #000000;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.content-section {
+    border-radius: 8px;
+    padding-top: 5px;
+    padding-bottom: 4px;
+    margin-left: 10px;
+}
+
+.card {
+    display: flex;
+    flex: 1600px;
+    height: 78vh;
+    border-radius: 8px;
+    padding: 3px;
+    background-image: url('images/background.jpg');
+    background-size: cover;
+    background-position: center 90%;
+    background-repeat: no-repeat;
+    max-width: 850px;
+}
+
+.personel-section {
+    color: white;
+    border: none;
+    justify-items: center;
+    margin-right: 20px;
+    padding: 15px;
+}
+
+/* form section */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 1000px;
+    width: 600px;
+    margin-top: 85px;
+}
+
+/* input section */
+.name-inputs {
+    display: flex;
+    gap: 15px;
+}
+
+.name-inputs input {
+    flex: 1;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    padding: 16px;
+    border-radius: 4px;
+    margin-bottom: 14px;
+    border: 0.5px solid #2b2929;
+    background-color: #2b2929;
+}
+
+input[type="password"] {
+    margin-bottom: 3px;
+}
+
+/* button section */
+.buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: none;
+}
+
+.buttons button {
+    flex: 1;
+}
+
+.check {
+    display: flex;
+    flex-direction: row;
+    align-content: flex-start;
+    margin-bottom: 15px;
+}
+
+.submit {
+    background-color: rgb(80, 102, 136);
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+}
+
+.google {
+    border: 0.2px solid white;
+    background-color: #242424;
+    color: white;
+    padding: 10px;
+    border-radius: 4px;
+    gap: 10px;
+
+}
+
+.apple {
+    border: 0.2px solid white;
+    background-color: #242424;
+    color: white;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+/* links */
+a {
+    text-decoration: underline;
+    color: rgb(80, 102, 136);
+}
+
+/* paragraphs & headings*/
+p {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: small;
+    font-weight: lighter;
+    margin-bottom: 40px;
+    margin-top: 5px;
+}
+
+h1 {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;;
+    font-size: 40px;
+    font-weight: medium;
+    margin-bottom: 5px;
+}
+
+h3 {
+    font-weight: lighter;
+} 
+
+h5 {
+    font-family: Roboto, sans-serif;
+    font-size: 10px;
+}
+
+#register {
+    display: grid;
+    align-items: center;
+}
+
+.card-text {
+    color: white;
+    font-family:  Verdana, sans-serif;
+    font-weight: lighter;
+    font-size: 30px;
+    line-height: 1.2;
+    display: grid;
+    align-items: end;
+    justify-content: center;
+    text-align: center;
+    width: 800px;
+    margin-bottom: 40px;
+    margin-left: 80px;
+}
+
+.web-button {
+    background-color: rgba(133, 150, 177, 0.322);
+    border-radius: 14px;
+    border:  rgba(133, 150, 177, 0.322);
+    color: white;
+    max-width: 200px;
+    width: 130px;
+    max-height: 2.2vh;
+    height: 2.2vh;
+    margin-top: 30px;
+    margin-right: 30px;
+}
+
+.web-link {
+    background-color: rgba(133, 150, 177, 0.322);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;;
+    border-radius: 14px;
+    color: white;
+    width: 130px;
+    height: 2.2vh;
+    border: rgba(133, 150, 177, 0.322);
+}
+
+.option {
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+
+.option-text {
+    margin-bottom: 22px !important;
+}
+
+@media (max-width: 768px) {
+    .home-grid {
+        grid-template-columns: 1fr; /* Single column on mobile */
+    }
+    
+    .content-section {
+        min-height: auto; /* Allow natural height on mobile */
+    }
+}
+
+/* Optional: For tablets/medium screens */
+@media (max-width: 1024px) and (min-width: 769px) {
+    .home-grid {
+        max-width: 900px;
+    }
+}
